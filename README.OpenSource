@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "libvpx",
+        "License": "BSD-3-Clause",
+        "License File": "LICENSE",
+        "Version Number": "9a7674e1a83d1261a49776c8794b87c9bccc85d7",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/webm/libvpx.git@9a7674e1a83d1261a49776c8794b87c9bccc85d7",
+        "Description": "第三方软件libvpx，VP8/VP9视频编解码器SDK"
+    }
+]
